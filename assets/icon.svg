@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="MiniMax native tool-call leak guard">
+  <title>MiniMax native tool-call leak guard</title>
+  <!--
+    A shield with a broken line running through it: the raw native protocol
+    coming out of the model, caught before it reaches the transcript. The
+    shield is the subject; the broken line is the thing it stops.
+  -->
+  <defs>
+    <linearGradient id="lg-plate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#091c36"/>
+      <stop offset="1" stop-color="#05121f"/>
+    </linearGradient>
+    <linearGradient id="lg-shield" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#57ebee"/>
+      <stop offset="1" stop-color="#4ac8ca"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#lg-plate)"/>
+
+  <!-- the shield, drawn to leave the 8px margin clear -->
+  <path d="M32 10l16 6v14c0 10-6.6 17.6-16 21-9.4-3.4-16-11-16-21V16z"
+        fill="none" stroke="url(#lg-shield)" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- the native protocol, breaking as it hits the shield -->
+  <path d="M14 30h9l4-6 4 12 4-9 4 6h7"
+        fill="none" stroke="#57ebee" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- monogram -->
+  <rect x="36" y="42" width="24" height="18" rx="6" fill="#091c36" stroke="#57ebee" stroke-width="2"/>
+  <text x="48" y="55" font-family="ui-sans-serif,-apple-system,Segoe UI,Roboto,sans-serif" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="0.3">LG</text>
+</svg>

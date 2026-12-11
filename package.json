@@ -1,0 +1,58 @@
+{
+  "name": "dsh-minimax-native-tool-leak-guard",
+  "description": "Keep MiniMax's native tool-call protocol out of the session: withhold the raw markup when the provider fails to convert it into a tool call, and retry the request instead of committing a garbled message.",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "lib/index.mjs",
+  "exports": {
+    ".": "./lib/index.mjs",
+    "./package.json": "./package.json",
+    "./icon": "./assets/icon.svg"
+  },
+  "icon": "./assets/icon.svg",
+  "files": [
+    "lib",
+    "test",
+    "assets/icon.svg",
+    "docs",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "minimax",
+    "llm",
+    "tool-call",
+    "malformed-response",
+    "retry",
+    "guard"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=22",
+    "dsh": ">=0.2.2-rc.5"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "author": {
+    "name": "boldandigital",
+    "url": "https://github.com/boldandigital"
+  },
+  "homepage": "https://github.com/boldandigital/dsh-minimax-native-tool-leak-guard#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/boldandigital/dsh-minimax-native-tool-leak-guard.git"
+  },
+  "bugs": {
+    "url": "https://github.com/boldandigital/dsh-minimax-native-tool-leak-guard/issues"
+  }
+}

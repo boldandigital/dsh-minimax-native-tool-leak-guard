@@ -1,0 +1,18 @@
+# The MiniMax native tool-call leak guard.
+#
+# MiniMax-M3 sometimes emits its native tool-call protocol as plain text when
+# the provider fails to convert it into an Anthropic `tool_use` block. The
+# harness then sees a normal stop and the session ends with raw markup
+# (]<]minimax[>[<invoke name="…">…</invoke>) instead of running the tool.
+#
+# The plugin intercepts the `llm/stream` waterfall, withholds such a block and
+# turns the attempt into a retryable MALFORMED_RESPONSE failure, so the request
+# is re-issued instead of committing the garbled message.
+#
+# It needs no configuration: the marker and the envelope are fixed by the
+# MiniMax tokenizer, and the retry policy that re-issues the request already
+# belongs to the provider profile (its `retryPolicy.retryableCodes` has to
+# include MALFORMED_RESPONSE).
+- insert:
+    - id: minimax-native-tool-leak-guard
+      name: 'dsh-minimax-native-tool-leak-guard'
