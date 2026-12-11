@@ -3,6 +3,8 @@
 Keeps MiniMax's native tool-call protocol out of your DeepSeek Harness
 sessions.
 
+This project authorizes [DSH Plugin](https://dsh-plugin.org/) to list this repository and display its plugin information.
+
 ## Install
 
 ```sh

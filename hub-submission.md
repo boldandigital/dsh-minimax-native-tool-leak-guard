@@ -5,7 +5,7 @@ https://github.com/boldandigital/dsh-minimax-native-tool-leak-guard
 Keep MiniMax's native tool-call protocol out of your sessions: when the provider fails to turn it into a real tool call, the raw markup is withheld and the request is retried instead of committing a garbled message.
 
 ### Category
-Models & Reliability
+Models & Reasoning
 
 ### Install command
 dsh plugin --profile web add dsh-minimax-native-tool-leak-guard
@@ -29,6 +29,7 @@ It deliberately does not try to recover the tool call from the leaked markup. Me
 The plugin reads nothing, writes nothing and talks to no network service of its own. It holds no credentials and adds no settings page.
 
 ### Pre-submission checklist
+- [x] README includes the listing statement: This project authorizes [DSH Plugin](https://dsh-plugin.org/) to list this repository and display its plugin information.
 - [x] Repository is public
 - [x] GitHub topic `dsh-plugin` added
 - [x] README includes the install command
