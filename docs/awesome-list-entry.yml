@@ -1,0 +1,24 @@
+# The entry file for the community awesome list
+# (awesome-dsh-plugin/awesome-dsh-plugin).
+#
+# That list keeps one YAML file per plugin under data/plugins/, named
+# <owner>__<repo>.yml, and the two READMEs are generated from them. The
+# submission is a pull request that adds exactly one file:
+#
+#   data/plugins/boldandigital__dsh-minimax-native-tool-leak-guard.yml
+#
+# The list's CI refuses a repository that is less than a day old, and this
+# repository was created on 2026-12-11, so the pull request can only be filed
+# from 2026-12-12 21:52 UTC onwards. The description is quoted because it
+# contains a colon and a space, which YAML would otherwise read as a nested
+# key.
+#
+# The icon field is left out on purpose: that list wants a 180px raster PNG,
+# and this repository ships the icon as an SVG. The list falls back to the
+# owner's avatar when the field is absent.
+
+url: https://github.com/boldandigital/dsh-minimax-native-tool-leak-guard
+name: boldandigital/dsh-minimax-native-tool-leak-guard
+category: model
+description:
+  en: 'Keeps MiniMax''s native tool-call protocol out of the session: when the provider fails to turn it into a real tool call, the raw markup is withheld instead of committed as a garbled message, and the request is retried.'
