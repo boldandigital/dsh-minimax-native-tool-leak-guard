@@ -1,5 +1,16 @@
 # dsh-minimax-native-tool-leak-guard
 
+> **Removed 2026-12-12 — this plugin is not needed.**
+>
+> Measured before the decision: 34 leaks in 169,962 assistant messages
+> (0.020%), across 23 of 2,564 sessions (0.90%). Every occurrence cost one
+> re-typed prompt rather than lost work. That was judged cheaper than running
+> a plugin on every response.
+>
+> It is gone from every profile and deprecated on npm. This repository stays
+> public as the record of the diagnosis, and the code still works — but it is
+> not installed, not listed in any index, and not recommended.
+
 Keeps MiniMax's native tool-call protocol out of your DeepSeek Harness
 sessions.
 
@@ -90,3 +101,4 @@ setting or provider route avoids it.
 ## Licence
 
 MIT.
+
