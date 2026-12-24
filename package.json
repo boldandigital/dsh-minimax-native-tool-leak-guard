@@ -44,10 +44,10 @@
     "test": "node --test test/*.test.mjs"
   },
   "author": {
-    "name": "boldandigital",
-    "url": "https://github.com/boldandigital"
+    "name": "Bold and Digital",
+    "url": "https://boldandigital.com"
   },
-  "homepage": "https://github.com/boldandigital/dsh-minimax-native-tool-leak-guard#readme",
+  "homepage": "https://hostsalt.com",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/boldandigital/dsh-minimax-native-tool-leak-guard.git"
